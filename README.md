@@ -34,7 +34,7 @@
 #### Week 01 (26.12.28 ~ 27.01.03)
 | Category | Title | Link |
 | :------: | :---: | :--: |
-| 완전탐색 | <a href="https://www.acmicpc.net/problem/2798">블랙잭</a> | <a href="풀이 링크">🔗</a> |
+| 1주차 | <a href="https://www.acmicpc.net/problem/2798">블랙잭</a> | <a href="풀이 링크">🔗</a> |
 
 #### 막힌 점 / 다시 풀 문제
 - 
@@ -50,10 +50,10 @@
 
 | Category | Title | Link |
 | :------: | :---: | :--: |
-| 완전탐색 | <a href="https://www.acmicpc.net/problem/2798">블랙잭</a> | <a href="">🔗</a> |
-| 문자열 | <a href="https://www.acmicpc.net/problem/1316">그룹 단어 체커</a> | <a href="">🔗</a> |
-| 완전탐색 | <a href="https://www.acmicpc.net/problem/7568">덩치</a> | <a href="">🔗</a> |
-| 완전탐색 | <a href="https://www.acmicpc.net/problem/1018">체스판 다시 칠하기</a> | <a href="">🔗</a> |
+| 1주차 | <a href="https://www.acmicpc.net/problem/2798">블랙잭</a> | <a href="">🔗</a> |
+| 1주차 | <a href="https://www.acmicpc.net/problem/1316">그룹 단어 체커</a> | <a href="">🔗</a> |
+| 1주차 | <a href="https://www.acmicpc.net/problem/7568">덩치</a> | <a href="">🔗</a> |
+| 1주차 | <a href="https://www.acmicpc.net/problem/1018">체스판 다시 칠하기</a> | <a href="">🔗</a> |
 | SQL | <a href="https://school.programmers.co.kr/learn/courses/30/lessons/131536">재구매가 일어난 상품과 회원 리스트 구하기</a> | <a href="">🔗</a> |
 <br>
 
@@ -61,10 +61,10 @@
 
 | Category | Title | Link |
 | :------: | :---: | :--: |
-| 정렬 | <a href="https://www.acmicpc.net/problem/10825">국영수</a> | <a href="">🔗</a> |
-| 해시 | <a href="https://www.acmicpc.net/problem/9375">패션왕 신해빈</a> | <a href="">🔗</a> |
-| 스택 | <a href="https://www.acmicpc.net/problem/9012">괄호</a> | <a href="">🔗</a> |
-| 해시 | <a href="https://www.acmicpc.net/problem/20291">파일 정리</a> | <a href="">🔗</a> |
+| 2주차 | <a href="https://www.acmicpc.net/problem/10825">국영수</a> | <a href="">🔗</a> |
+| 2주차 | <a href="https://www.acmicpc.net/problem/9375">패션왕 신해빈</a> | <a href="">🔗</a> |
+| 2주차 | <a href="https://www.acmicpc.net/problem/9012">괄호</a> | <a href="">🔗</a> |
+| 2주차 | <a href="https://www.acmicpc.net/problem/20291">파일 정리</a> | <a href="">🔗</a> |
 | SQL | <a href="https://school.programmers.co.kr/learn/courses/30/lessons/131533">상품 별 오프라인 매출 구하기</a> | <a href="">🔗</a> |
 <br>
 
@@ -72,10 +72,10 @@
 
 | Category | Title | Link |
 | :------: | :---: | :--: |
-| 구현 | <a href="https://www.acmicpc.net/problem/1244">스위치 켜고 끄기</a> | <a href="">🔗</a> |
-| 구현 | <a href="https://www.acmicpc.net/problem/20125">쿠키의 신체 측정</a> | <a href="">🔗</a> |
-| 큐 | <a href="https://www.acmicpc.net/problem/1966">프린터 큐</a> | <a href="">🔗</a> |
-| 시뮬레이션 | <a href="https://www.acmicpc.net/problem/14503">로봇 청소기</a> | <a href="">🔗</a> |
+| 3주차 | <a href="https://www.acmicpc.net/problem/1244">스위치 켜고 끄기</a> | <a href="">🔗</a> |
+| 3주차 | <a href="https://www.acmicpc.net/problem/20125">쿠키의 신체 측정</a> | <a href="">🔗</a> |
+| 3주차 | <a href="https://www.acmicpc.net/problem/1966">프린터 큐</a> | <a href="">🔗</a> |
+| 3주차 | <a href="https://www.acmicpc.net/problem/14503">로봇 청소기</a> | <a href="">🔗</a> |
 | SQL | <a href="https://school.programmers.co.kr/learn/courses/30/lessons/164668">조건에 맞는 사용자와 총 거래금액 조회하기</a> | <a href="">🔗</a> |
 <br>
 
@@ -83,10 +83,10 @@
 
 | Category | Title | Link |
 | :------: | :---: | :--: |
-| 백트래킹 | <a href="https://www.acmicpc.net/problem/15649">N과 M (1)</a> | <a href="">🔗</a> |
-| 백트래킹 | <a href="https://www.acmicpc.net/problem/1182">부분수열의 합</a> | <a href="">🔗</a> |
-| 백트래킹 | <a href="https://www.acmicpc.net/problem/14889">스타트와 링크</a> | <a href="">🔗</a> |
-| 백트래킹 | <a href="https://www.acmicpc.net/problem/14888">연산자 끼워넣기</a> | <a href="">🔗</a> |
+| 4주차 | <a href="https://www.acmicpc.net/problem/15649">N과 M (1)</a> | <a href="">🔗</a> |
+| 4주차 | <a href="https://www.acmicpc.net/problem/1182">부분수열의 합</a> | <a href="">🔗</a> |
+| 4주차 | <a href="https://www.acmicpc.net/problem/14889">스타트와 링크</a> | <a href="">🔗</a> |
+| 4주차 | <a href="https://www.acmicpc.net/problem/14888">연산자 끼워넣기</a> | <a href="">🔗</a> |
 | SQL | <a href="https://school.programmers.co.kr/learn/courses/30/lessons/59044">오랜 기간 보호한 동물(1)</a> | <a href="">🔗</a> |
 <br>
 
@@ -94,10 +94,10 @@
 
 | Category | Title | Link |
 | :------: | :---: | :--: |
-| DFS/BFS | <a href="https://www.acmicpc.net/problem/1260">DFS와 BFS</a> | <a href="">🔗</a> |
-| DFS/BFS | <a href="https://www.acmicpc.net/problem/10451">순열 사이클</a> | <a href="">🔗</a> |
-| DFS/BFS | <a href="https://www.acmicpc.net/problem/2178">미로 탐색</a> | <a href="">🔗</a> |
-| DFS/BFS | <a href="https://www.acmicpc.net/problem/7576">토마토</a> | <a href="">🔗</a> |
+| 5주차 | <a href="https://www.acmicpc.net/problem/1260">DFS와 BFS</a> | <a href="">🔗</a> |
+| 5주차 | <a href="https://www.acmicpc.net/problem/10451">순열 사이클</a> | <a href="">🔗</a> |
+| 5주차 | <a href="https://www.acmicpc.net/problem/2178">미로 탐색</a> | <a href="">🔗</a> |
+| 5주차 | <a href="https://www.acmicpc.net/problem/7576">토마토</a> | <a href="">🔗</a> |
 | SQL | <a href="https://school.programmers.co.kr/learn/courses/30/lessons/151139">대여 횟수가 많은 자동차들의 월별 대여 횟수 구하기</a> | <a href="">🔗</a> |
 <br>
 
@@ -105,10 +105,10 @@
 
 | Category | Title | Link |
 | :------: | :---: | :--: |
-| 누적합 | <a href="https://www.acmicpc.net/problem/11659">구간 합 구하기 4</a> | <a href="">🔗</a> |
-| 슬라이딩 윈도우 | <a href="https://www.acmicpc.net/problem/21921">블로그</a> | <a href="">🔗</a> |
-| 이분탐색 | <a href="https://www.acmicpc.net/problem/1654">랜선 자르기</a> | <a href="">🔗</a> |
-| 그리디 | <a href="https://www.acmicpc.net/problem/1931">회의실 배정</a> | <a href="">🔗</a> |
+| 6주차 | <a href="https://www.acmicpc.net/problem/11659">구간 합 구하기 4</a> | <a href="">🔗</a> |
+| 6주차 | <a href="https://www.acmicpc.net/problem/21921">블로그</a> | <a href="">🔗</a> |
+| 6주차 | <a href="https://www.acmicpc.net/problem/1654">랜선 자르기</a> | <a href="">🔗</a> |
+| 6주차 | <a href="https://www.acmicpc.net/problem/1931">회의실 배정</a> | <a href="">🔗</a> |
 | SQL | <a href="https://school.programmers.co.kr/learn/courses/30/lessons/299305">대장균들의 자식의 수 구하기</a> | <a href="">🔗</a> |
 <br>
 
@@ -116,10 +116,10 @@
 
 | Category | Title | Link |
 | :------: | :---: | :--: |
-| DP | <a href="https://www.acmicpc.net/problem/1463">1로 만들기</a> | <a href="">🔗</a> |
-| DP | <a href="https://www.acmicpc.net/problem/2579">계단 오르기</a> | <a href="">🔗</a> |
-| DP | <a href="https://www.acmicpc.net/problem/1912">연속합</a> | <a href="">🔗</a> |
-| DP | <a href="https://www.acmicpc.net/problem/14501">퇴사</a> | <a href="">🔗</a> |
+| 7주차 | <a href="https://www.acmicpc.net/problem/1463">1로 만들기</a> | <a href="">🔗</a> |
+| 7주차 | <a href="https://www.acmicpc.net/problem/2579">계단 오르기</a> | <a href="">🔗</a> |
+| 7주차 | <a href="https://www.acmicpc.net/problem/1912">연속합</a> | <a href="">🔗</a> |
+| 7주차 | <a href="https://www.acmicpc.net/problem/14501">퇴사</a> | <a href="">🔗</a> |
 | SQL | <a href="https://school.programmers.co.kr/learn/courses/30/lessons/151137">자동차 종류 별 특정 옵션이 포함된 자동차 수 구하기</a> | <a href="">🔗</a> |
 <br>
 
@@ -127,10 +127,10 @@
 
 | Category | Title | Link |
 | :------: | :---: | :--: |
-| DFS/BFS | <a href="https://www.acmicpc.net/problem/6118">숨바꼭질</a> | <a href="">🔗</a> |
-| 다익스트라 | <a href="https://www.acmicpc.net/problem/1753">최단경로</a> | <a href="">🔗</a> |
-| 구현 | <a href="https://www.acmicpc.net/problem/16926">배열 돌리기 1</a> | <a href="">🔗</a> |
-| 슬라이딩 윈도우 | <a href="https://www.acmicpc.net/problem/2531">회전 초밥</a> | <a href="">🔗</a> |
+| 8주차 | <a href="https://www.acmicpc.net/problem/6118">숨바꼭질</a> | <a href="">🔗</a> |
+| 8주차 | <a href="https://www.acmicpc.net/problem/1753">최단경로</a> | <a href="">🔗</a> |
+| 8주차 | <a href="https://www.acmicpc.net/problem/16926">배열 돌리기 1</a> | <a href="">🔗</a> |
+| 8주차 | <a href="https://www.acmicpc.net/problem/2531">회전 초밥</a> | <a href="">🔗</a> |
 | SQL | <a href="https://school.programmers.co.kr/learn/courses/30/lessons/284528">연간 평가점수에 해당하는 평가 등급 및 성과금 조회하기</a> | <a href="">🔗</a> |
 <br>
 
@@ -138,10 +138,10 @@
 
 | Category | Title | Link |
 | :------: | :---: | :--: |
-| 시뮬레이션 | <a href="https://www.acmicpc.net/problem/15683">감시</a> | <a href="">🔗</a> |
-| 문자열 | <a href="https://www.acmicpc.net/problem/1662">압축</a> | <a href="">🔗</a> |
-| 누적합 | <a href="https://www.acmicpc.net/problem/1451">직사각형으로 나누기</a> | <a href="">🔗</a> |
-| DFS/BFS | <a href="https://www.acmicpc.net/problem/14502">연구소</a> | <a href="">🔗</a> |
+| 9주차 | <a href="https://www.acmicpc.net/problem/15683">감시</a> | <a href="">🔗</a> |
+| 9주차 | <a href="https://www.acmicpc.net/problem/1662">압축</a> | <a href="">🔗</a> |
+| 9주차 | <a href="https://www.acmicpc.net/problem/1451">직사각형으로 나누기</a> | <a href="">🔗</a> |
+| 9주차 | <a href="https://www.acmicpc.net/problem/14502">연구소</a> | <a href="">🔗</a> |
 | SQL | <a href="https://school.programmers.co.kr/learn/courses/30/lessons/131124">그룹별 조건에 맞는 식당 목록 출력하기</a> | <a href="">🔗</a> |
 <br>
 
@@ -149,9 +149,9 @@
 
 | Category | Title | Link |
 | :------: | :---: | :--: |
-| 수학 | <a href="https://www.acmicpc.net/problem/1193">분수찾기</a> | <a href="">🔗</a> |
-| 문자열 | <a href="https://www.acmicpc.net/problem/17413">단어 뒤집기 2</a> | <a href="">🔗</a> |
-| DP | <a href="https://www.acmicpc.net/problem/9465">스티커</a> | <a href="">🔗</a> |
-| DFS/BFS | <a href="https://www.acmicpc.net/problem/2589">보물섬</a> | <a href="">🔗</a> |
+| 10주차 | <a href="https://www.acmicpc.net/problem/1193">분수찾기</a> | <a href="">🔗</a> |
+| 10주차 | <a href="https://www.acmicpc.net/problem/17413">단어 뒤집기 2</a> | <a href="">🔗</a> |
+| 10주차 | <a href="https://www.acmicpc.net/problem/9465">스티커</a> | <a href="">🔗</a> |
+| 10주차 | <a href="https://www.acmicpc.net/problem/2589">보물섬</a> | <a href="">🔗</a> |
 | SQL | <a href="https://school.programmers.co.kr/learn/courses/30/lessons/131534">상품을 구매한 회원 비율 구하기</a> | <a href="">🔗</a> |
 <br>
